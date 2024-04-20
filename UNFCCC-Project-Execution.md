@@ -1,6 +1,14 @@
- # Below is the detailed Execution Process of IEA-Attendance Project:
+ ### Below is the detailed Execution Process of IEA-Attendance Project:
 
-# 1. we will use the files in python_files/extract_data folder, based on the input file type
+## 1. Extraction of Text Data
+## 2. Classifcation of Data
+## 3. Manual Verification
+## 4. Text Classification and Standardization
+## 5. Additional Variable Extraction
+
+## 1. Extraction of Text Data
+
+### we will use the files in python_files/extract_data folder, based on the input file type
 
 each file at it's bottom contains the instructions to run the code. 
 for example, as most of the file are PDF 2 columns files:
@@ -29,8 +37,8 @@ for example, as most of the file are PDF 2 columns files:
  SingleColumnImagePDFTextExtraction(pdf_path).run()
 
 
- ** manually take the output of this function(which is printed in the shell) and verify it for Entity names, as if they are correct or not and then manually correct
- something which is not correct and not handled in this below functions. Once it is ready, keep the corrected data in this list, in the below format:
+- manually take the output of this function(which is printed in the shell) and verify it for Entity names, as if they are correct or not and then manually correct
+- something which is not correct and not handled in this below functions. Once it is ready, keep the corrected data in this list, in the below format:
 
 
  This is the Example format:
@@ -40,4 +48,11 @@ for example, as most of the file are PDF 2 columns files:
 
 ImageSingleColumnCorrectExtractedContents(manually_corrected_ip_data, title_match_pattern).run()
 
+----
+## 2. Classifcation of Data
 
+from the step 1, we will have a Python list of lists data, we have to manually add the Group Types to this data, by checking the original pdf file, there are approximately 7 Groups in each  pdf.
+
+Once we have Added the Groups, we have to copy the data and give the list of lists to classify_data function in classify_data.py file.
+
+It will classify the data and give the output as a csv file with 7 columns and intermediate Temporary Columns.
