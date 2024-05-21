@@ -223,9 +223,9 @@ The CSV files [cops.cleaned.csv](https://github.com/bagozzib/UNFCCC-Attendance-D
 
 The English-translated versions are available here:
 
-[cops.cleaned.translated.csv](https://github.com/bagozzib/UNFCCC-Attendance-Data/blob/main/master%20data/cops.cleaned.translated.csv)
+- [cops.cleaned.translated.csv](https://github.com/bagozzib/UNFCCC-Attendance-Data/blob/main/master%20data/cops.cleaned.translated.csv)
 
-[precops.cleaned.translated.csv](https://github.com/bagozzib/UNFCCC-Attendance-Data/blob/main/master%20data/precops.cleaned.translated.csv)
+- [precops.cleaned.translated.csv](https://github.com/bagozzib/UNFCCC-Attendance-Data/blob/main/master%20data/precops.cleaned.translated.csv)
 
 
 The translated files alongside the original language versions are Present in the [master data](https://github.com/bagozzib/UNFCCC-Attendance-Data/tree/main/master%20data) folder for reference.
