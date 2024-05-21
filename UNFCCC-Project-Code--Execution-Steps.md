@@ -218,7 +218,7 @@ Throughout the classification process, extensive debugging and error logging are
 - ##### IO (International Organizations): 
    - A binary indicator (0 or 1) that signifies if the group is an International Organization or a specialized agency.
 
-#### English Translation:
+### English Translation:
 The CSV files [cops.cleaned.csv](https://github.com/bagozzib/UNFCCC-Attendance-Data/blob/main/master%20data/cops.cleaned.csv) and [precops.cleaned.csv](https://github.com/bagozzib/UNFCCC-Attendance-Data/blob/main/master%20data/precops.cleaned.csv) contain fields such as Delegation, Job_Title, Division, and Affiliation with text in Spanish and French. These fields have been converted into English using the [spanish_french_translate_to_english.py](https://github.com/bagozzib/UNFCCC-Attendance-Data/blob/main/python_files/spanish_french_translate_to_english.py) script.
 
 The English-translated versions are available here:
