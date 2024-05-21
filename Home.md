@@ -72,5 +72,3 @@ It then added the following additional variables using the following two R scrip
 - Group affiliations: Separate indicator variables for IGO (Intergovernmental Organizations), NGO (Non-Governmental Organizations), Observer, Party, and IO (related to "United Nations Secretariat units and bodies" and "Specialized agencies and related organizations"). These binary variables classify participants into categories reflecting the organizational affiliations and roles of their delegations at each (pre-)COP. 
 
 
-## Conclusion
-In conclusion, the project effectively addressed the challenges associated with extracting and categorizing attendee information from (pre-)COP PDF documents. By leveraging a combination of OCR technology, NLP packages, Heuristics, and manual verification processes, the project achieved accurate classification of attendee details into predefined categories.
