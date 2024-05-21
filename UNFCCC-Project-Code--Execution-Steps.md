@@ -111,9 +111,9 @@ Once we have all the data in Python Lists of Lists, we will pass this data to th
 --------
 
 ## 2. Data Classification.
-- Once the data is extracted (using above steps) and stored in a list or array format, use the `classify_data.py` script to classify the data. The script segregates the data into the following categories:
+- Once the data is extracted (using above steps) and stored in a list or array format, use the `classify_data.py` script to classify the data. The script segregates the data into the categories like `Group Type`, `Delegation`, `Honorific`, `Person Name`, `Job Title`, `Division`, and `Affiliation`.
 
-- We have to store the above step 1 output, Extracted data in [inputs_file.py](https://github.com/bagozzib/UNFCCC-Attendance-Data/blob/main/python_files/inputs_file.py) file, `extracted_input_data variable`.
+- We have to store the above step 1 output, Extracted data in [inputs_file.py](https://github.com/bagozzib/UNFCCC-Attendance-Data/blob/main/python_files/inputs_file.py) file, `extracted_input_data` variable.
 
 ### Key Components
 
@@ -165,7 +165,7 @@ Throughout the classification process, extensive debugging and error logging are
 
     We then used the `FinalDataCleaning_COP.R` and `FinalDataCleaning_PreCOP.R` R scripts in `r_code`, to clean the data and to create updated csv files with the columns names specified further below. Note that these scripts create several additional variables.
 
-**The Output after cleaning and creating the above dataset consists of the columns listed below.**
+**The Output after cleaning are [cops.cleaned.csv](https://github.com/bagozzib/UNFCCC-Attendance-Data/blob/main/master%20data/cops.cleaned.csv) and [precops.cleaned.csv](https://github.com/bagozzib/UNFCCC-Attendance-Data/blob/main/master%20data/precops.cleaned.csv) CSV files consists of the columns listed below.**
 
 - ##### Group_Type: 
     - Specifies the classification of the group that the attendee's delegation can be categorized as, such as intergovernmental organizations, non-governmental organizations, or specialized agencies.
@@ -217,3 +217,15 @@ Throughout the classification process, extensive debugging and error logging are
 
 - ##### IO (International Organizations): 
    - A binary indicator (0 or 1) that signifies if the group is an International Organization or a specialized agency.
+
+#### English Translation:
+The CSV files [cops.cleaned.csv](https://github.com/bagozzib/UNFCCC-Attendance-Data/blob/main/master%20data/cops.cleaned.csv) and [precops.cleaned.csv](https://github.com/bagozzib/UNFCCC-Attendance-Data/blob/main/master%20data/precops.cleaned.csv) contain fields such as Delegation, Job_Title, Division, and Affiliation with text in Spanish and French. These fields have been converted into English using the [spanish_french_translate_to_english.py](https://github.com/bagozzib/UNFCCC-Attendance-Data/blob/main/python_files/spanish_french_translate_to_english.py) script.
+
+The English-translated versions are available here:
+
+[cops.cleaned.translated.csv](https://github.com/bagozzib/UNFCCC-Attendance-Data/blob/main/master%20data/cops.cleaned.translated.csv)
+
+[precops.cleaned.translated.csv](https://github.com/bagozzib/UNFCCC-Attendance-Data/blob/main/master%20data/precops.cleaned.translated.csv)
+
+
+The translated files alongside the original language versions are Present in the [master data](https://github.com/bagozzib/UNFCCC-Attendance-Data/tree/main/master%20data) folder for reference.
