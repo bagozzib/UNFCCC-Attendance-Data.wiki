@@ -167,36 +167,53 @@ Throughout the classification process, extensive debugging and error logging are
 
 **The Output after cleaning and creating the above dataset consists of the below columns.**
 
-**Group_Type**: Specifies the classification of the group, the individual belongs to, such as intergovernmental organizations, non-governmental organizations, or specialized agencies.
+- ##### Group_Type: 
+    - Specifies the classification of the group, the individual belongs to, such as intergovernmental organizations, non-governmental organizations, or specialized agencies.
 
-**Delegation**: Represents the specific delegation or country that the individual is part of during the COP event.
+- ##### Delegation: 
+   - Represents the specific delegation or country that the individual is part of during the COP event.
 
-**Honorific**: Contains titles or honorifics associated with the individual, such as "Dr.", "Mr.", "Ms.", indicating their formal or social status.
+- ##### Honorific: 
+   - Contains titles or honorifics associated with the individual, such as "Dr.", "Mr.", "Ms.", indicating their formal or social status.
 
-**Person_Name**: The full name of the individual attending the COP event.
+- ##### Person_Name: 
+   - The full name of the individual attending the COP event.
 
-**Job_Title**: The professional title or position held by the individual within their respective organization.
+- ##### Job_Title: 
+   - The professional title or position held by the individual within their respective organization.
 
-**Division**: Specifies the division or department within the organization that the individual is associated with.
+- ##### Division: 
+   - Specifies the division or department within the organization that the individual is associated with.
 
-**Affiliation**: Indicates the broader organization or body the individual is affiliated with, which might be different from the 'Division' if specifically noted.
+- ##### Affiliation: 
+   - Indicates the broader organization or body the individual is affiliated with, which might be different from the 'Division' if specifically noted.
 
-**Virtual**: A binary indicator (0 or 1) showing whether the individual's participation was virtual.
+- ##### Virtual: 
+   - A binary indicator (0 or 1) showing whether the individual's participation was virtual.
 
-**Year**: The year in which the COP event took place.
+- ##### Year: 
+   - The year in which the COP event took place.
 
-**Meeting**: The specific COP meeting and session number, formatted as a combination of the COP number and session details.
+- ##### Meeting: 
+   - The specific COP meeting and session number, formatted as a combination of the COP number and session details.
 
-**Location**: The geographic location or venue where the COP event occurred, cleaned and standardized.
+- ##### Location: 
+   - The geographic location or venue where the COP event occurred, cleaned and standardized.
 
-**Female**: A binary indicator (0 for male, 1 for female) based on the title, used to infer gender.
+- ##### Female: 
+   - A binary indicator (0 for male, 1 for female) based on the title, used to infer gender.
 
-**IGO (Intergovernmental organizations)**: A binary indicator (0 or 1) specifying if the group is an Intergovernmental Organization.
+- ##### IGO (Intergovernmental organizations): 
+   - A binary indicator (0 or 1) specifying if the group is an Intergovernmental Organization.
 
-**NGO (Non-governmental organizations)**: A binary indicator (0 or 1) denoting if the group is a Non-governmental Organization.
+- ##### NGO (Non-governmental organizations): 
+   - A binary indicator (0 or 1) denoting if the group is a Non-governmental Organization.
 
-**Observer**: A binary indicator (0 or 1) showing if the individual or group has observer status at the COP.
+- ##### Observer: 
+   - A binary indicator (0 or 1) showing if the individual or group has observer status at the COP.
 
-**Party**: A binary indicator (0 or 1) indicating whether the group represents a party to the convention.
+- ##### Party: 
+   - A binary indicator (0 or 1) indicating whether the group represents a party to the convention.
 
-**IO (International Organizations)**: A binary indicator (0 or 1) that signifies if the group is an International Organization or a specialized agency.
+- ##### IO (International Organizations): 
+   - A binary indicator (0 or 1) that signifies if the group is an International Organization or a specialized agency.
