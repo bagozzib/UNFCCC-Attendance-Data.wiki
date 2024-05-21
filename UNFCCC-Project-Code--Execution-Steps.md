@@ -1,7 +1,7 @@
 
 # Usage
 ### Step-by-Step Instructions
-we need to perform 3 steps, to generate a convert a UNFCCC Participants PDF file to CSV File.
+One needs to perform 3 steps to generate and convert a UNFCCC Participants PDF file to CSV File.
 
 - Data Extraction
 - Data Classification
@@ -9,7 +9,7 @@ we need to perform 3 steps, to generate a convert a UNFCCC Participants PDF file
 
 ## 1.Data Extraction from UNFCCC (pre-)COP PDF Documents
 
-- The extraction process is tailored to handle various formats of PDFs encountered in UNFCCC (pre-)COP documents, extracting data into structured formats(csv) for further processing and analysis.
+- The extraction process is tailored to handle various formats of PDFs encountered in UNFCCC (pre-)COP documents, extracting data into structured formats (csv) for further processing and analysis.
 
 - Based on the type of PDF (text or image) and its column format, follow the appropriate steps:
 
@@ -30,7 +30,7 @@ pdf_path = "input_pdf_path"
 ```
 
 ### steps to Extract the data
-- Based on the type of Input PDF file, follow the suitable process.
+- Based on the type of Input PDF file, follow the suitable process:
 
 #### 1. Single Column Text and Image Files
 ##### Text PDF
@@ -44,7 +44,7 @@ pdf_path = "input_pdf_path"
 - `ExtractTwoColumnsPDF` class handles the extraction from two-column text PDFs. This involves distinguishing text columns based on x-coordinate thresholds, ensuring accurate text extraction from each column separately.
 
 ##### Image PDF
-- For image-based two-column PDFs, the text extraction first requires conversion to text using an online OCR service(i love pdf) or similar tools before using `ExtractTwoColumnsPDF`. 
+- For image-based two-column PDFs, the text extraction first requires conversion to text using an online OCR service (i love pdf) or similar tools before using `ExtractTwoColumnsPDF`. 
 
 #### 3. Three Columns Text and Image Files
 ##### Text PDF
@@ -72,7 +72,7 @@ To initiate extraction, uncomment the above mentioned appropriate method calls i
 - Post-extraction, a manual review and correction phase is critical to ensure the accuracy of extracted data, particularly for names and titles. Use the `ImageSingleColumnCorrectExtractedContents` class for further corrections after initial OCR processing.
 
 -----
-Once the appropriate function is un commented, it will take the input pdf file as input and give the list of lists details as output.
+Once the appropriate function is un-commented, it will take the input PDF file as input and give the list of lists details as output.
 
 example output format:
 ```
@@ -88,7 +88,7 @@ example output format:
 ['Ms. Odeta Zheku', 'Information Associate', 'Climate Change Unit', 'Ministry of Environment']
 ['H.E. Mr. Aldhurim Resuli', 'Ambassador of the Republic of Albania to', 'Canada']
 ```
-Now, These lists has all the columns data except the Group Type, To Add it, go through the PDF and in the Participation Statistics, we have the Group Types Names, search for them in the original PDF, and Add them Appropriately in the output list of lists data.
+Now, These lists have all the columns data except the Group Type column. To add it, go through the PDF and in the Participation Statistics section, one can find the Group Types names for that particular PDF. Search for them in the original PDF, and add them Appropriately in the output list of lists data.
 ```
 Example:
 [[Group:Parties],
@@ -103,7 +103,7 @@ Example:
 ['H.E. Mr. Aldhurim Resuli', 'Ambassador of the Republic of Albania to', 'Canada']]
 ```
 
-- Parties had 'Entity' as key, earlier. We changed it to Group, manually by seeing it from the Participation statistics in the PDF file.
+- Parties had 'Entity' as key within earlier steps. We changed it to Group, manually, by seeing it from the Participation statistics in the PDF file.
 
 Once we have all the data in Python Lists of Lists, we will pass this data to the classify_data.py file.
 
@@ -111,14 +111,14 @@ Once we have all the data in Python Lists of Lists, we will pass this data to th
 --------
 
 ## 2. Data Classification.
-- Once the data is extracted(using above steps) and present in a list or array format, use the `classify_data.py` script to classify the data. The script segregates the data into the following categories:
+- Once the data is extracted (using above steps) and stored in a list or array format, use the `classify_data.py` script to classify the data. The script segregates the data into the following categories:
 
 - we have to store the above step 1 output, Extracted data in [inputs_file.py](https://github.com/bagozzib/UNFCCC-Attendance-Data/blob/main/python_files/inputs_file.py) file, `extracted_input_data variable`.
 
 ### Key Components
 
 #### 1. Input Data Preparation
-- Data is initially read and pre-processed to format and clean before classification. This includes the application of text normalization techniques, stop words removal, and the consolidation of fragmented text segments.
+- Data is initially read and pre-processed for formatting and cleaning before classification. This includes the application of text normalization techniques, stop words removal, and the consolidation of fragmented text segments.
 
 #### Manual String Correction
 - Text data that has been formatted or arranged incorrectly during PDF extraction is manually corrected through the `get_manual_strings` function. This function allows for the handling of special cases where automatic text extraction fails to preserve the proper structure of the data.
@@ -143,12 +143,12 @@ Once we have all the data in Python Lists of Lists, we will pass this data to th
    - Catches any additional information that does not fit into other categories.
 
 #### Output Generation
-After classification, data is structured into a DataFrame and subsequently written to an Excel file. This file serves as the final output, presenting the classified data in a user-friendly format, which is especially useful for further analysis or reporting.
+After classification, data is structured into a DataFrame and subsequently written to an Excel file. This file serves as the final output, presenting the classified data in a user-friendly format, which is especially useful for further manual checking, analysis, or reporting.
 
 #### Debugging and Error Handling
 Throughout the classification process, extensive debugging and error logging are implemented to capture and resolve issues such as misclassified names or incorrectly split data, displayed in the Console.
 
-##### The csv file from step2, contains the below fields:
+##### The CSV file from step 2 contains the following fields:
 - Group Type
 - Delegation
 - Honorific
@@ -161,47 +161,47 @@ Throughout the classification process, extensive debugging and error logging are
 --------
 
 ## 3. Data Cleaning:
-- Once, we have a csv file from step 2, we have manually verified the data in Job Title, Division, and Affiliation columns, for any potential inaccuracies(rare), to increase the Authenticity of the dataset.
+- Once we have a csv file from step 2, we manually verify the data in Job Title, Division, and Affiliation columns for any potential inaccuracies (rare), to increase the accuracy of the dataset.
 
-    We, Then used the `FinalDataCleaning_COP.R` and `FinalDataCleaning_PreCOP.R` R scripts in `r_code`, to clean the data and to create the updated csv file with the below new columns.
+    We then used the `FinalDataCleaning_COP.R` and `FinalDataCleaning_PreCOP.R` R scripts in `r_code`, to clean the data and to create updated csv files with the below new columns.
 
 **The Output after cleaning and creating the above dataset consists of the below columns.**
 
 - ##### Group_Type: 
-    - Specifies the classification of the group, the individual belongs to, such as intergovernmental organizations, non-governmental organizations, or specialized agencies.
+    - Specifies the classification of the group that the attendee's delegation can be categorized as, such as intergovernmental organizations, non-governmental organizations, or specialized agencies.
 
 - ##### Delegation: 
-   - Represents the specific delegation or country that the individual is part of during the COP event.
+   - Represents the specific delegation that the attendee formally attends on behalf of during the COP event.
 
 - ##### Honorific: 
-   - Contains titles or honorifics associated with the individual, such as "Dr.", "Mr.", "Ms.", indicating their formal or social status.
+   - Contains titles or honorifics associated with the attendee, such as "Dr.", "Mr.", "Ms.", which in many cases can in turn be used to discern attendee gender.
 
 - ##### Person_Name: 
    - The full name of the individual attending the COP event.
 
 - ##### Job_Title: 
-   - The professional title or position held by the individual within their respective organization.
+   - The professional title or position held by the individual attendee within their respective organization.
 
 - ##### Division: 
-   - Specifies the division or department within the organization that the individual is associated with.
+   - Specifies the division or department within the organization that the individual attendee is associated with.
 
 - ##### Affiliation: 
-   - Indicates the broader organization or body the individual is affiliated with, which might be different from the 'Division' if specifically noted.
+   - Indicates any additional or higher-level organization that the individual attendee is affiliated with, which might be different from the 'Division' if specifically noted.
 
 - ##### Virtual: 
    - A binary indicator (0 or 1) showing whether the individual's participation was virtual.
 
 - ##### Year: 
-   - The year in which the COP event took place.
+   - The year in which the (pre-)COP event took place.
 
 - ##### Meeting: 
-   - The specific COP meeting and session number, formatted as a combination of the COP number and session details.
+   - The specific (pre-)COP meeting and session number, formatted as a combination of the (pre-)COP number and session details.
 
 - ##### Location: 
-   - The geographic location or venue where the COP event occurred, cleaned and standardized.
+   - The geographic location or venue where the (pre-)COP event occurred, cleaned and standardized.
 
 - ##### Female: 
-   - A binary indicator (0 for male, 1 for female) based on the title, used to infer gender.
+   - A binary indicator (0 for male, 1 for female, NA for other/unknown) based on Honorific, used to infer gender.
 
 - ##### IGO (Intergovernmental organizations): 
    - A binary indicator (0 or 1) specifying if the group is an Intergovernmental Organization.
