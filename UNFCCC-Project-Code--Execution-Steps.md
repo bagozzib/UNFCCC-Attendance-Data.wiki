@@ -1,7 +1,7 @@
 
 # Usage
 ### Step-by-Step Instructions
-we need to do 3 steps, to generate a convert a UNFCCC Participants PDF file to CSV File.
+we need to perform 3 steps, to generate a convert a UNFCCC Participants PDF file to CSV File.
 
 - Data Extraction
 - Data Classification
