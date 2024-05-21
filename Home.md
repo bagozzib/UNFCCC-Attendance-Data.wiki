@@ -1,6 +1,6 @@
-Welcome to the IEA-Attendance wiki!
+Welcome to the UNFCCC-Attendance wiki!
 
-# Steps to Extract and Classify, All the Attendence data from UNFCCC (pre-)COP Source pdf files, to the CSV files.
+# Steps to Extract and Classify Attendance data from UNFCCC (pre-)COP Source pdf files to CSV files.
 
 
 ## Installation
@@ -12,9 +12,9 @@ pip install -r requirements.txt
 ## Usage
 
 step 1: Extracting the data from the pdf or image files.
-step2: classifying the data to Group Type, Delegation, Honorific, Person Name, Job Title, Division, and Affiliation
+step 2: classifying the data to Group Type, Delegation, Honorific, Person Name, Job Title, Division, and Affiliation
 
-Step1 (Extracting the data):
+Step 1 (Extracting the data):
 
 select the uploaded project files, based on the PDF type(image/text) and column format, the output of the files will be a list or array of data.
  
@@ -33,7 +33,7 @@ After running the extraction scripts, manually verify the extracted data for ent
 - Image Single Column Correction:
 Run the ImageSingleColumnCorrectExtractedContents(manually_corrected_ip_data, title_match_pattern).run() method to correct extracted contents from single-column image PDF files.
 
-## **Step2 (Classifying  the data):**
+## **Step 2 (Classifying  the data):**
 Once we have the data in a list or Array format, we will use the classify_data to segreagte the data to these Group Type, Delegation, Honorific, Person Name, Job Title, Division, Affiliation columns and generate an excel file.
 
 
