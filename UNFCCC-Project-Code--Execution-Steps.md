@@ -113,7 +113,7 @@ Once we have all the data in Python Lists of Lists, we will pass this data to th
 ## 2. Data Classification.
 - Once the data is extracted (using above steps) and stored in a list or array format, use the `classify_data.py` script to classify the data. The script segregates the data into the following categories:
 
-- we have to store the above step 1 output, Extracted data in [inputs_file.py](https://github.com/bagozzib/UNFCCC-Attendance-Data/blob/main/python_files/inputs_file.py) file, `extracted_input_data variable`.
+- We have to store the above step 1 output, Extracted data in [inputs_file.py](https://github.com/bagozzib/UNFCCC-Attendance-Data/blob/main/python_files/inputs_file.py) file, `extracted_input_data variable`.
 
 ### Key Components
 
