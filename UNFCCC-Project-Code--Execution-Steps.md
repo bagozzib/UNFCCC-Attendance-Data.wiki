@@ -88,7 +88,7 @@ example output format:
 ['Ms. Odeta Zheku', 'Information Associate', 'Climate Change Unit', 'Ministry of Environment']
 ['H.E. Mr. Aldhurim Resuli', 'Ambassador of the Republic of Albania to', 'Canada']
 ```
-Now, These lists have all the columns data except the Group Type column. To add it, go through the PDF and in the Participation Statistics section, one can find the Group Types names for that particular PDF. Search for them in the original PDF, and add them Appropriately in the output list of lists data.
+Now, these lists have all the columns data except the Group Type column. To add it, go through the PDF and in the Participation Statistics section, one can find the Group Types names for that particular PDF. Search for these Group Type names in the original PDF, and add them Appropriately in the output list of lists data.
 ```
 Example:
 [[Group:Parties],
@@ -148,7 +148,7 @@ After classification, data is structured into a DataFrame and subsequently writt
 #### Debugging and Error Handling
 Throughout the classification process, extensive debugging and error logging are implemented to capture and resolve issues such as misclassified names or incorrectly split data, displayed in the Console.
 
-##### The CSV file from step 2 contains the following fields:
+##### The file from step 2 contains the following fields:
 - Group Type
 - Delegation
 - Honorific
@@ -161,11 +161,11 @@ Throughout the classification process, extensive debugging and error logging are
 --------
 
 ## 3. Data Cleaning:
-- Once we have a csv file from step 2, we manually verify the data in Job Title, Division, and Affiliation columns for any potential inaccuracies (rare), to increase the accuracy of the dataset.
+- Once we have a dataset file from step 2, we manually verify the data in Job Title, Division, and Affiliation columns for any potential inaccuracies (rare), to increase the accuracy of the dataset.
 
-    We then used the `FinalDataCleaning_COP.R` and `FinalDataCleaning_PreCOP.R` R scripts in `r_code`, to clean the data and to create updated csv files with the below new columns.
+    We then used the `FinalDataCleaning_COP.R` and `FinalDataCleaning_PreCOP.R` R scripts in `r_code`, to clean the data and to create updated csv files with the columns names specified further below. Note that these scripts create several additional variables.
 
-**The Output after cleaning and creating the above dataset consists of the below columns.**
+**The Output after cleaning and creating the above dataset consists of the columns listed below.**
 
 - ##### Group_Type: 
     - Specifies the classification of the group that the attendee's delegation can be categorized as, such as intergovernmental organizations, non-governmental organizations, or specialized agencies.
