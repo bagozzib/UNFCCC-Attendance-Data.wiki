@@ -163,7 +163,7 @@ Throughout the classification process, extensive debugging and error logging are
 ## 3. Data Cleaning:
 - Once we have a dataset file from step 2, we manually verify the data in Job Title, Division, and Affiliation columns for any potential inaccuracies (rare), to increase the accuracy of the dataset.
 
-    We then used the `FinalDataCleaning_COP.R` and `FinalDataCleaning_PreCOP.R` R scripts in `r_code`, to clean the data and to create updated csv files with the columns names specified further below. Note that these scripts create several additional variables.
+    We then used the `FinalDataCleaning_COP.R` and `FinalDataCleaning_PreCOP.R` R scripts in `r_code`, to clean the data and to create updated csv files with the columns names specified further below. This is followed by `FinalDatasetFormatting.R' which was primarily used to standardize the text encoding of the csv files produced by `FinalDataCleaning_COP.R` and `FinalDataCleaning_PreCOP.R`, and to then save the final versions of our datasets. Note that these three scripts also create several additional variables.
 
 **The Output after cleaning are [cops.cleaned.csv](https://github.com/bagozzib/UNFCCC-Attendance-Data/blob/main/master%20data/cops.cleaned.csv) and [precops.cleaned.csv](https://github.com/bagozzib/UNFCCC-Attendance-Data/blob/main/master%20data/precops.cleaned.csv) CSV files consists of the columns listed below.**
 
@@ -218,6 +218,12 @@ Throughout the classification process, extensive debugging and error logging are
 - ##### IO (International Organizations): 
    - A binary indicator (0 or 1) that signifies if the group is an International Organization or a specialized agency.
 
+- ##### Delegation_COW: 
+   - A numeric identifier variable that provides COW country-codes for Party and Observer state delegations.
+
+- ##### Delegation_ISO: 
+   -  A string identifier variable that provides three letter ISO country-codes for Party and Observer state delegations.
+
 ### English Translation:
 The CSV files [cops.cleaned.csv](https://github.com/bagozzib/UNFCCC-Attendance-Data/blob/main/master%20data/cops.cleaned.csv) and [precops.cleaned.csv](https://github.com/bagozzib/UNFCCC-Attendance-Data/blob/main/master%20data/precops.cleaned.csv) contain fields such as Delegation, Job_Title, Division, and Affiliation with text in Spanish and French. These fields have been converted into English using the [spanish_french_translate_to_english.py](https://github.com/bagozzib/UNFCCC-Attendance-Data/blob/main/python_files/spanish_french_translate_to_english.py) script.
 
@@ -228,4 +234,4 @@ The English-translated versions are available here:
 - [precops.cleaned.translated.csv](https://github.com/bagozzib/UNFCCC-Attendance-Data/blob/main/master%20data/precops.cleaned.translated.csv)
 
 
-The translated files alongside the original language versions are Present in the [master data](https://github.com/bagozzib/UNFCCC-Attendance-Data/tree/main/master%20data) folder for reference.
+The translated files alongside the original language versions are present in the [master data](https://github.com/bagozzib/UNFCCC-Attendance-Data/tree/main/master%20data) folder for reference.
