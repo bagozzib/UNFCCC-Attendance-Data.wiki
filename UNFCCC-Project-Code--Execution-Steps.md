@@ -191,6 +191,9 @@ Throughout the classification process, extensive debugging and error logging are
 - ##### Virtual: 
    - A binary indicator (0 or 1) showing whether the individual's participation was virtual.
 
+- ##### Overflow: 
+   - A binary indicator (0 or 1) showing whether the individual's participation designation was as overflow.
+
 - ##### Year: 
    - The year in which the (pre-)COP event took place.
 
