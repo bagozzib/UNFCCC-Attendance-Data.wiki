@@ -194,6 +194,9 @@ Throughout the classification process, extensive debugging and error logging are
 - ##### Overflow: 
    - A binary indicator (0 or 1) showing whether the individual's participation designation was as overflow.
 
+- ##### Relation: 
+   - A string variable indicating (for applicable years, when provided) the relationship between the attendee and the attendee delegation, with categories such as "Guest of the nominating entity", "Unpaid advisor capacity", or "Partner/sponsorship of the nominating entity." 
+
 - ##### Year: 
    - The year in which the (pre-)COP event took place.
 
